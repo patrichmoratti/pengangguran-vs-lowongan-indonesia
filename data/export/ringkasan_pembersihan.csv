@@ -1,0 +1,6 @@
+langkah,sebelum,sesudah,terbuang
+Hapus duplikat vacancy_id,20514,20514,0
+Buang sumber Kalibrr,20514,18838,1676
+Buang tanggal tidak terbaca,18838,18838,0
+Batasi periode 2026-10-01 s.d. 2026-12-31,18838,18838,0
+Buang judul kosong,18838,18838,0

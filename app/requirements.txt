@@ -1,0 +1,5 @@
+# Dependensi dashboard saja (dipakai Streamlit Community Cloud). Pipeline lengkap: ../requirements.txt
+streamlit>=1.50,<2
+pandas>=2.2,<4
+plotly>=6.0,<8
+psycopg2-binary>=2.9.9   # hanya dipakai bila PG_DSN diatur; tanpa itu app membaca data/export/*.csv

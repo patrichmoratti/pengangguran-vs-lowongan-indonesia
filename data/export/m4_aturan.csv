@@ -1,0 +1,31 @@
+kelompok,antecedent,consequent,support,confidence,lift
+Menengah,"Microsoft Excel, Microsoft Office",Microsoft Word,0.0423,0.9281,19.114
+Menengah,Manajemen Rantai Pasokan,Manajemen Logistik,0.0238,0.7767,24.598
+Menengah,Manajemen Logistik,Manajemen Rantai Pasokan,0.0238,0.7547,24.598
+Menengah,Microsoft Word,Microsoft Excel,0.0465,0.9571,11.599
+Menengah,Microsoft Excel,Microsoft Word,0.0465,0.5632,11.599
+Menengah,Manajemen Logistik,Manajemen Gudang,0.0203,0.6415,24.197
+Menengah,Manajemen Gudang,Manajemen Logistik,0.0203,0.764,24.197
+Menengah,Microsoft Word,Microsoft Office,0.0441,0.908,10.368
+Menengah,Microsoft Office,Microsoft Word,0.0441,0.5034,10.368
+Menengah,"Keterampilan Komunikasi, Microsoft Office",Administrasi,0.0209,0.7071,18.119
+Menengah,"Kerjasama Tim, Microsoft Office",Administrasi,0.0206,0.7113,18.229
+Menengah,"Kerjasama Tim, Microsoft Excel",Microsoft Word,0.0203,0.8293,17.079
+Menengah,Bidang: Penjualan dan Pengembangan Bisnis,Sales And Marketing,0.0277,0.5082,12.453
+Menengah,Sales And Marketing,Bidang: Penjualan dan Pengembangan Bisnis,0.0277,0.6788,12.453
+Menengah,"Keterampilan Komunikasi, Microsoft Office",Microsoft Word,0.0217,0.7374,15.186
+Tinggi,"Bidang: Marketing dan Relasi Publik, Content Marketing",Content Strategy,0.0285,0.7404,21.035
+Tinggi,Content Strategy,Content Marketing,0.0285,0.8105,20.07
+Tinggi,Content Marketing,Content Strategy,0.0285,0.7064,20.07
+Tinggi,"Microsoft Excel, Microsoft Office",Microsoft Word,0.0248,0.7976,21.528
+Tinggi,"Bidang: Edukasi, Communication Skills",Teaching,0.0241,0.7386,21.208
+Tinggi,Teaching,Bidang: Edukasi,0.0322,0.9255,15.81
+Tinggi,Bidang: Edukasi,Teaching,0.0322,0.5506,15.81
+Tinggi,"Bidang: Akuntansi & Keuangan, Microsoft Excel",Accounting,0.0256,0.75,18.074
+Tinggi,"Microsoft Excel, Teamwork",Microsoft Word,0.0237,0.7111,19.193
+Tinggi,"Bidang: Akuntansi & Keuangan, Microsoft Excel",Tax Accounting,0.02,0.587,22.313
+Tinggi,"Content Marketing, Social Media",Content Strategy,0.02,0.7714,21.917
+Tinggi,Marketing Communications,Bidang: Marketing dan Relasi Publik,0.0567,0.8644,7.599
+Tinggi,Bidang: Marketing dan Relasi Publik,Marketing Communications,0.0567,0.4984,7.599
+Tinggi,Tax Accounting,Accounting,0.0215,0.8169,19.686
+Tinggi,Accounting,Tax Accounting,0.0215,0.5179,19.686

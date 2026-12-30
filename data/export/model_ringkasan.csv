@@ -1,0 +1,5 @@
+model,metrik,nilai,target,lulus,catatan,run_at
+M1,macro_f1,0.7826,0.75,True,"baseline kelas terbanyak 0,12; uji 3544 lowongan; 670 dari 1121 lowongan tanpa jenjang diisi model",2026-12-28 21:15:22.999789+00:00
+M2,silhouette,0.3937,0.35,True,"terpilih k=4, fitur: kepadatan lowongan, TPT, status kota; 514 kab/kota; aturan: silhouette tertinggi dengan tiap klaster minimal 5% kab/kota. Kandidat teratas: kepadatan lowongan, TPT, status kota, informal, IPM k=3: 0,419 (ada klaster < 5%); kepadatan lowongan, TPT, status kota k=4: 0,394; kepadatan lowongan, TPT k=3: 0,378; kepadatan lowongan, TPT, status kota k=5: 0,378",2026-12-28 21:16:35.547631+00:00
+M3,roc_auc,0.7743,0.75,True,"baseline aturan (status kota) ROC-AUC 0,67; label: TPT > nasional 4,85%; tanpa fitur turunan TPT",2026-12-28 21:16:36.399028+00:00
+M4,lift_min,7.5995,1.5,True,"30 aturan (support >= 2%, confidence >= 0,3, tanpa aturan redundan); Menengah: 3357 transaksi unik dari 6085 lowongan berketerampilan; Tinggi: 2699 transaksi unik dari 4069 lowongan berketerampilan",2026-12-28 21:16:36.794540+00:00

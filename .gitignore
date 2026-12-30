@@ -1,0 +1,52 @@
+# Pola whitelist: abaikan semua, lalu izinkan hanya bagian data mining.
+/*
+
+# ===== Yang di-commit =====
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/.streamlit/
+!/app/
+!/models/
+!/notebooks/
+!/analysis/
+!/data/
+
+# Dari data/ hanya hasil agregat yang dibaca dashboard
+/data/*
+!/data/export/
+
+# Dari .streamlit/ hanya tema
+/.streamlit/*
+!/.streamlit/config.toml
+
+# ===== Tetap diblokir, juga di dalam folder yang diizinkan =====
+# Kredensial
+config/
+secrets.toml
+.env
+.env.*
+*.pem
+*.key
+pg_password*
+bps_key*
+
+# Data mentah tingkat lowongan
+*.jsonl
+karirhub_*.csv
+lowongan*.csv
+/notebooks/*.csv
+/analysis/*.csv
+/models/*.csv
+
+# Python, log, dan file sementara
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

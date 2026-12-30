@@ -1,0 +1,229 @@
+pulau,prov_name,jenjang,kelompok,urutan,angkatan_kerja,penganggur,sumber,lowongan,lowongan_total_prov,porsi_penganggur,porsi_lowongan,tpt_jenjang
+Sumatera,Aceh,<=SD,Dasar,1,1072446,24666,estimasi_porsi_nasional,0,350.0,16.1,0.0,2.3
+Sumatera,Aceh,Diploma,Tinggi,5,69701,3004,estimasi_porsi_nasional,7,350.0,1.96,2.0,4.31
+Sumatera,Aceh,SMA,Menengah,3,684421,47088,estimasi_porsi_nasional,32,350.0,30.74,9.14,6.88
+Sumatera,Aceh,SMK,Menengah,4,457657,39496,estimasi_porsi_nasional,98,350.0,25.78,28.0,8.63
+Sumatera,Aceh,SMP,Dasar,2,535947,20366,estimasi_porsi_nasional,0,350.0,13.29,0.0,3.8
+Sumatera,Aceh,Universitas,Tinggi,6,344502,18569,estimasi_porsi_nasional,213,350.0,12.12,60.86,5.39
+Bali dan Nusa Tenggara,Bali,<=SD,Dasar,1,286991,6601,estimasi_porsi_nasional,19,4282.0,16.1,0.44,2.3
+Bali dan Nusa Tenggara,Bali,Diploma,Tinggi,5,18652,804,estimasi_porsi_nasional,522,4282.0,1.96,12.19,4.31
+Bali dan Nusa Tenggara,Bali,SMA,Menengah,3,183154,12601,estimasi_porsi_nasional,1757,4282.0,30.74,41.03,6.88
+Bali dan Nusa Tenggara,Bali,SMK,Menengah,4,122471,10569,estimasi_porsi_nasional,1233,4282.0,25.78,28.79,8.63
+Bali dan Nusa Tenggara,Bali,SMP,Dasar,2,143422,5450,estimasi_porsi_nasional,215,4282.0,13.29,5.02,3.8
+Bali dan Nusa Tenggara,Bali,Universitas,Tinggi,6,92190,4969,estimasi_porsi_nasional,536,4282.0,12.12,12.52,5.39
+Jawa,Banten,<=SD,Dasar,1,2886822,66397,estimasi_porsi_nasional,17,889.0,16.1,1.91,2.3
+Jawa,Banten,Diploma,Tinggi,5,187622,8087,estimasi_porsi_nasional,135,889.0,1.96,15.19,4.31
+Jawa,Banten,SMA,Menengah,3,1842332,126752,estimasi_porsi_nasional,327,889.0,30.74,36.78,6.88
+Jawa,Banten,SMK,Menengah,4,1231927,106315,estimasi_porsi_nasional,122,889.0,25.78,13.72,8.63
+Jawa,Banten,SMP,Dasar,2,1442669,54821,estimasi_porsi_nasional,74,889.0,13.29,8.32,3.8
+Jawa,Banten,Universitas,Tinggi,6,927335,49983,estimasi_porsi_nasional,214,889.0,12.12,24.07,5.39
+Sumatera,Bengkulu,<=SD,Dasar,1,275580,6338,estimasi_porsi_nasional,0,169.0,16.1,0.0,2.3
+Sumatera,Bengkulu,Diploma,Tinggi,5,17911,772,estimasi_porsi_nasional,4,169.0,1.96,2.37,4.31
+Sumatera,Bengkulu,SMA,Menengah,3,175871,12100,estimasi_porsi_nasional,44,169.0,30.74,26.04,6.88
+Sumatera,Bengkulu,SMK,Menengah,4,117601,10149,estimasi_porsi_nasional,54,169.0,25.78,31.95,8.63
+Sumatera,Bengkulu,SMP,Dasar,2,137719,5233,estimasi_porsi_nasional,1,169.0,13.29,0.59,3.8
+Sumatera,Bengkulu,Universitas,Tinggi,6,88525,4771,estimasi_porsi_nasional,66,169.0,12.12,39.05,5.39
+Jawa,DI Yogyakarta,<=SD,Dasar,1,551264,12679,estimasi_porsi_nasional,1,1745.0,16.1,0.06,2.3
+Jawa,DI Yogyakarta,Diploma,Tinggi,5,35828,1544,estimasi_porsi_nasional,350,1745.0,1.96,20.06,4.31
+Jawa,DI Yogyakarta,SMA,Menengah,3,351810,24204,estimasi_porsi_nasional,828,1745.0,30.74,47.45,6.88
+Jawa,DI Yogyakarta,SMK,Menengah,4,235247,20302,estimasi_porsi_nasional,165,1745.0,25.78,9.46,8.63
+Jawa,DI Yogyakarta,SMP,Dasar,2,275490,10469,estimasi_porsi_nasional,167,1745.0,13.3,9.57,3.8
+Jawa,DI Yogyakarta,Universitas,Tinggi,6,177083,9545,estimasi_porsi_nasional,234,1745.0,12.12,13.41,5.39
+Jawa,DKI Jakarta,<=SD,Dasar,1,2312609,53190,estimasi_porsi_nasional,81,2720.0,16.1,2.98,2.3
+Jawa,DKI Jakarta,Diploma,Tinggi,5,150303,6478,estimasi_porsi_nasional,958,2720.0,1.96,35.22,4.31
+Jawa,DKI Jakarta,SMA,Menengah,3,1475877,101540,estimasi_porsi_nasional,944,2720.0,30.74,34.71,6.88
+Jawa,DKI Jakarta,SMK,Menengah,4,986887,85168,estimasi_porsi_nasional,44,2720.0,25.78,1.62,8.63
+Jawa,DKI Jakarta,SMP,Dasar,2,1155711,43917,estimasi_porsi_nasional,82,2720.0,13.29,3.01,3.8
+Jawa,DKI Jakarta,Universitas,Tinggi,6,742881,40041,estimasi_porsi_nasional,611,2720.0,12.12,22.46,5.39
+Sulawesi,Gorontalo,<=SD,Dasar,1,156944,3610,estimasi_porsi_nasional,0,93.0,16.1,0.0,2.3
+Sulawesi,Gorontalo,Diploma,Tinggi,5,10200,440,estimasi_porsi_nasional,1,93.0,1.96,1.08,4.31
+Sulawesi,Gorontalo,SMA,Menengah,3,100160,6891,estimasi_porsi_nasional,4,93.0,30.74,4.3,6.88
+Sulawesi,Gorontalo,SMK,Menengah,4,66975,5780,estimasi_porsi_nasional,39,93.0,25.78,41.94,8.63
+Sulawesi,Gorontalo,SMP,Dasar,2,78432,2980,estimasi_porsi_nasional,0,93.0,13.29,0.0,3.8
+Sulawesi,Gorontalo,Universitas,Tinggi,6,50415,2717,estimasi_porsi_nasional,49,93.0,12.12,52.69,5.39
+Sumatera,Jambi,<=SD,Dasar,1,576495,13259,estimasi_porsi_nasional,4,227.0,16.1,1.76,2.3
+Sumatera,Jambi,Diploma,Tinggi,5,37468,1615,estimasi_porsi_nasional,11,227.0,1.96,4.85,4.31
+Sumatera,Jambi,SMA,Menengah,3,367912,25312,estimasi_porsi_nasional,33,227.0,30.74,14.54,6.88
+Sumatera,Jambi,SMK,Menengah,4,246014,21231,estimasi_porsi_nasional,84,227.0,25.78,37.0,8.63
+Sumatera,Jambi,SMP,Dasar,2,288099,10948,estimasi_porsi_nasional,28,227.0,13.29,12.33,3.8
+Sumatera,Jambi,Universitas,Tinggi,6,185188,9982,estimasi_porsi_nasional,67,227.0,12.12,29.52,5.39
+Jawa,Jawa Barat,<=SD,Dasar,1,12458779,286552,estimasi_porsi_nasional,27,3716.0,16.1,0.73,2.3
+Jawa,Jawa Barat,Diploma,Tinggi,5,809729,34899,estimasi_porsi_nasional,529,3716.0,1.96,14.24,4.31
+Jawa,Jawa Barat,SMA,Menengah,3,7951031,547031,estimasi_porsi_nasional,1264,3716.0,30.74,34.02,6.88
+Jawa,Jawa Barat,SMK,Menengah,4,5316679,458829,estimasi_porsi_nasional,1179,3716.0,25.78,31.73,8.63
+Jawa,Jawa Barat,SMP,Dasar,2,6226189,236595,estimasi_porsi_nasional,225,3716.0,13.29,6.05,3.8
+Jawa,Jawa Barat,Universitas,Tinggi,6,4002139,215715,estimasi_porsi_nasional,492,3716.0,12.12,13.24,5.39
+Jawa,Jawa Tengah,<=SD,Dasar,1,7283640,167524,estimasi_porsi_nasional,8,7343.0,16.1,0.11,2.3
+Jawa,Jawa Tengah,Diploma,Tinggi,5,473383,20403,estimasi_porsi_nasional,1096,7343.0,1.96,14.93,4.31
+Jawa,Jawa Tengah,SMA,Menengah,3,4648325,319805,estimasi_porsi_nasional,2063,7343.0,30.74,28.09,6.88
+Jawa,Jawa Tengah,SMK,Menengah,4,3108232,268240,estimasi_porsi_nasional,2371,7343.0,25.78,32.29,8.63
+Jawa,Jawa Tengah,SMP,Dasar,2,3639949,138318,estimasi_porsi_nasional,472,7343.0,13.29,6.43,3.8
+Jawa,Jawa Tengah,Universitas,Tinggi,6,2339727,126111,estimasi_porsi_nasional,1333,7343.0,12.12,18.15,5.39
+Jawa,Jawa Timur,<=SD,Dasar,1,6725669,154690,estimasi_porsi_nasional,25,7830.0,16.1,0.32,2.3
+Jawa,Jawa Timur,Diploma,Tinggi,5,437119,18840,estimasi_porsi_nasional,784,7830.0,1.96,10.01,4.31
+Jawa,Jawa Timur,SMA,Menengah,3,4292235,295306,estimasi_porsi_nasional,2690,7830.0,30.74,34.36,6.88
+Jawa,Jawa Timur,SMK,Menengah,4,2870122,247692,estimasi_porsi_nasional,2540,7830.0,25.78,32.44,8.63
+Jawa,Jawa Timur,SMP,Dasar,2,3361107,127722,estimasi_porsi_nasional,351,7830.0,13.29,4.48,3.8
+Jawa,Jawa Timur,Universitas,Tinggi,6,2160490,116450,estimasi_porsi_nasional,1440,7830.0,12.12,18.39,5.39
+Kalimantan,Kalimantan Barat,<=SD,Dasar,1,1037890,23871,estimasi_porsi_nasional,5,1807.0,16.1,0.28,2.3
+Kalimantan,Kalimantan Barat,Diploma,Tinggi,5,67455,2907,estimasi_porsi_nasional,18,1807.0,1.96,1.0,4.31
+Kalimantan,Kalimantan Barat,SMA,Menengah,3,662368,45571,estimasi_porsi_nasional,106,1807.0,30.74,5.87,6.88
+Kalimantan,Kalimantan Barat,SMK,Menengah,4,442911,38223,estimasi_porsi_nasional,1393,1807.0,25.78,77.09,8.63
+Kalimantan,Kalimantan Barat,SMP,Dasar,2,518678,19710,estimasi_porsi_nasional,166,1807.0,13.29,9.19,3.8
+Kalimantan,Kalimantan Barat,Universitas,Tinggi,6,333402,17970,estimasi_porsi_nasional,119,1807.0,12.12,6.59,5.39
+Kalimantan,Kalimantan Selatan,<=SD,Dasar,1,653938,15041,estimasi_porsi_nasional,3,1236.0,16.1,0.24,2.3
+Kalimantan,Kalimantan Selatan,Diploma,Tinggi,5,42501,1832,estimasi_porsi_nasional,72,1236.0,1.96,5.83,4.31
+Kalimantan,Kalimantan Selatan,SMA,Menengah,3,417335,28713,estimasi_porsi_nasional,103,1236.0,30.74,8.33,6.88
+Kalimantan,Kalimantan Selatan,SMK,Menengah,4,279062,24083,estimasi_porsi_nasional,916,1236.0,25.78,74.11,8.63
+Kalimantan,Kalimantan Selatan,SMP,Dasar,2,326801,12418,estimasi_porsi_nasional,39,1236.0,13.29,3.16,3.8
+Kalimantan,Kalimantan Selatan,Universitas,Tinggi,6,210065,11322,estimasi_porsi_nasional,103,1236.0,12.12,8.33,5.39
+Kalimantan,Kalimantan Tengah,<=SD,Dasar,1,410331,9438,estimasi_porsi_nasional,1047,2181.0,16.1,48.01,2.3
+Kalimantan,Kalimantan Tengah,Diploma,Tinggi,5,26668,1149,estimasi_porsi_nasional,68,2181.0,1.96,3.12,4.31
+Kalimantan,Kalimantan Tengah,SMA,Menengah,3,261868,18017,estimasi_porsi_nasional,49,2181.0,30.74,2.25,6.88
+Kalimantan,Kalimantan Tengah,SMK,Menengah,4,175105,15112,estimasi_porsi_nasional,766,2181.0,25.78,35.12,8.63
+Kalimantan,Kalimantan Tengah,SMP,Dasar,2,205060,7792,estimasi_porsi_nasional,170,2181.0,13.29,7.79,3.8
+Kalimantan,Kalimantan Tengah,Universitas,Tinggi,6,131811,7105,estimasi_porsi_nasional,81,2181.0,12.12,3.71,5.39
+Kalimantan,Kalimantan Timur,<=SD,Dasar,1,753804,17337,estimasi_porsi_nasional,2,855.0,16.1,0.23,2.3
+Kalimantan,Kalimantan Timur,Diploma,Tinggi,5,48992,2112,estimasi_porsi_nasional,33,855.0,1.96,3.86,4.31
+Kalimantan,Kalimantan Timur,SMA,Menengah,3,481068,33097,estimasi_porsi_nasional,161,855.0,30.74,18.83,6.88
+Kalimantan,Kalimantan Timur,SMK,Menengah,4,321680,27761,estimasi_porsi_nasional,584,855.0,25.78,68.3,8.63
+Kalimantan,Kalimantan Timur,SMP,Dasar,2,376708,14315,estimasi_porsi_nasional,20,855.0,13.29,2.34,3.8
+Kalimantan,Kalimantan Timur,Universitas,Tinggi,6,242145,13052,estimasi_porsi_nasional,55,855.0,12.12,6.43,5.39
+Kalimantan,Kalimantan Utara,<=SD,Dasar,1,106629,2452,estimasi_porsi_nasional,0,107.0,16.1,0.0,2.3
+Kalimantan,Kalimantan Utara,Diploma,Tinggi,5,6930,299,estimasi_porsi_nasional,1,107.0,1.96,0.93,4.31
+Kalimantan,Kalimantan Utara,SMA,Menengah,3,68049,4682,estimasi_porsi_nasional,31,107.0,30.74,28.97,6.88
+Kalimantan,Kalimantan Utara,SMK,Menengah,4,45503,3927,estimasi_porsi_nasional,42,107.0,25.78,39.25,8.63
+Kalimantan,Kalimantan Utara,SMP,Dasar,2,53287,2025,estimasi_porsi_nasional,3,107.0,13.3,2.8,3.8
+Kalimantan,Kalimantan Utara,Universitas,Tinggi,6,34253,1846,estimasi_porsi_nasional,30,107.0,12.12,28.04,5.39
+Sumatera,Kepulauan Bangka Belitung,<=SD,Dasar,1,256145,5891,estimasi_porsi_nasional,0,73.0,16.1,0.0,2.3
+Sumatera,Kepulauan Bangka Belitung,Diploma,Tinggi,5,16648,718,estimasi_porsi_nasional,3,73.0,1.96,4.11,4.31
+Sumatera,Kepulauan Bangka Belitung,SMA,Menengah,3,163469,11247,estimasi_porsi_nasional,8,73.0,30.74,10.96,6.88
+Sumatera,Kepulauan Bangka Belitung,SMK,Menengah,4,109308,9433,estimasi_porsi_nasional,23,73.0,25.78,31.51,8.63
+Sumatera,Kepulauan Bangka Belitung,SMP,Dasar,2,128007,4864,estimasi_porsi_nasional,0,73.0,13.29,0.0,3.8
+Sumatera,Kepulauan Bangka Belitung,Universitas,Tinggi,6,82282,4435,estimasi_porsi_nasional,39,73.0,12.12,53.42,5.39
+Sumatera,Kepulauan Riau,<=SD,Dasar,1,507971,11683,estimasi_porsi_nasional,4,306.0,16.1,1.31,2.3
+Sumatera,Kepulauan Riau,Diploma,Tinggi,5,33014,1423,estimasi_porsi_nasional,17,306.0,1.96,5.56,4.31
+Sumatera,Kepulauan Riau,SMA,Menengah,3,324181,22304,estimasi_porsi_nasional,98,306.0,30.74,32.03,6.88
+Sumatera,Kepulauan Riau,SMK,Menengah,4,216772,18707,estimasi_porsi_nasional,25,306.0,25.78,8.17,8.63
+Sumatera,Kepulauan Riau,SMP,Dasar,2,253855,9646,estimasi_porsi_nasional,12,306.0,13.29,3.92,3.8
+Sumatera,Kepulauan Riau,Universitas,Tinggi,6,163176,8795,estimasi_porsi_nasional,150,306.0,12.12,49.02,5.39
+Sumatera,Lampung,<=SD,Dasar,1,1492382,34325,estimasi_porsi_nasional,0,528.0,16.1,0.0,2.3
+Sumatera,Lampung,Diploma,Tinggi,5,96994,4180,estimasi_porsi_nasional,15,528.0,1.96,2.84,4.31
+Sumatera,Lampung,SMA,Menengah,3,952419,65526,estimasi_porsi_nasional,277,528.0,30.74,52.46,6.88
+Sumatera,Lampung,SMK,Menengah,4,636861,54961,estimasi_porsi_nasional,86,528.0,25.78,16.29,8.63
+Sumatera,Lampung,SMP,Dasar,2,745807,28341,estimasi_porsi_nasional,7,528.0,13.29,1.33,3.8
+Sumatera,Lampung,Universitas,Tinggi,6,479398,25840,estimasi_porsi_nasional,143,528.0,12.12,27.08,5.39
+Maluku dan Papua,Maluku,<=SD,Dasar,1,432334,9944,estimasi_porsi_nasional,0,159.0,16.1,0.0,2.3
+Maluku dan Papua,Maluku,Diploma,Tinggi,5,28099,1211,estimasi_porsi_nasional,34,159.0,1.96,21.38,4.31
+Maluku dan Papua,Maluku,SMA,Menengah,3,275910,18983,estimasi_porsi_nasional,2,159.0,30.74,1.26,6.88
+Maluku dan Papua,Maluku,SMK,Menengah,4,184495,15922,estimasi_porsi_nasional,56,159.0,25.78,35.22,8.63
+Maluku dan Papua,Maluku,SMP,Dasar,2,216056,8210,estimasi_porsi_nasional,4,159.0,13.29,2.52,3.8
+Maluku dan Papua,Maluku,Universitas,Tinggi,6,138879,7486,estimasi_porsi_nasional,63,159.0,12.12,39.62,5.39
+Maluku dan Papua,Maluku Utara,<=SD,Dasar,1,224880,5172,estimasi_porsi_nasional,0,127.0,16.1,0.0,2.3
+Maluku dan Papua,Maluku Utara,Diploma,Tinggi,5,14616,630,estimasi_porsi_nasional,11,127.0,1.96,8.66,4.31
+Maluku dan Papua,Maluku Utara,SMA,Menengah,3,143515,9874,estimasi_porsi_nasional,7,127.0,30.74,5.51,6.88
+Maluku dan Papua,Maluku Utara,SMK,Menengah,4,95966,8282,estimasi_porsi_nasional,56,127.0,25.78,44.09,8.63
+Maluku dan Papua,Maluku Utara,SMP,Dasar,2,112382,4271,estimasi_porsi_nasional,0,127.0,13.3,0.0,3.8
+Maluku dan Papua,Maluku Utara,Universitas,Tinggi,6,72238,3894,estimasi_porsi_nasional,53,127.0,12.12,41.73,5.39
+Bali dan Nusa Tenggara,Nusa Tenggara Barat,<=SD,Dasar,1,685602,15769,estimasi_porsi_nasional,0,174.0,16.1,0.0,2.3
+Bali dan Nusa Tenggara,Nusa Tenggara Barat,Diploma,Tinggi,5,44559,1920,estimasi_porsi_nasional,5,174.0,1.96,2.87,4.31
+Bali dan Nusa Tenggara,Nusa Tenggara Barat,SMA,Menengah,3,437543,30103,estimasi_porsi_nasional,42,174.0,30.74,24.14,6.88
+Bali dan Nusa Tenggara,Nusa Tenggara Barat,SMK,Menengah,4,292575,25249,estimasi_porsi_nasional,84,174.0,25.78,48.28,8.63
+Bali dan Nusa Tenggara,Nusa Tenggara Barat,SMP,Dasar,2,342625,13020,estimasi_porsi_nasional,1,174.0,13.29,0.57,3.8
+Bali dan Nusa Tenggara,Nusa Tenggara Barat,Universitas,Tinggi,6,220236,11871,estimasi_porsi_nasional,42,174.0,12.12,24.14,5.39
+Bali dan Nusa Tenggara,Nusa Tenggara Timur,<=SD,Dasar,1,717078,16493,estimasi_porsi_nasional,0,567.0,16.1,0.0,2.3
+Bali dan Nusa Tenggara,Nusa Tenggara Timur,Diploma,Tinggi,5,46605,2009,estimasi_porsi_nasional,21,567.0,1.96,3.7,4.31
+Bali dan Nusa Tenggara,Nusa Tenggara Timur,SMA,Menengah,3,457630,31485,estimasi_porsi_nasional,207,567.0,30.74,36.51,6.88
+Bali dan Nusa Tenggara,Nusa Tenggara Timur,SMK,Menengah,4,306007,26408,estimasi_porsi_nasional,166,567.0,25.78,29.28,8.63
+Bali dan Nusa Tenggara,Nusa Tenggara Timur,SMP,Dasar,2,358355,13617,estimasi_porsi_nasional,1,567.0,13.29,0.18,3.8
+Bali dan Nusa Tenggara,Nusa Tenggara Timur,Universitas,Tinggi,6,230347,12416,estimasi_porsi_nasional,172,567.0,12.12,30.34,5.39
+Maluku dan Papua,Papua,<=SD,Dasar,1,227351,5229,estimasi_porsi_nasional,0,126.0,16.1,0.0,2.3
+Maluku dan Papua,Papua,Diploma,Tinggi,5,14776,637,estimasi_porsi_nasional,2,126.0,1.96,1.59,4.31
+Maluku dan Papua,Papua,SMA,Menengah,3,145092,9982,estimasi_porsi_nasional,1,126.0,30.74,0.79,6.88
+Maluku dan Papua,Papua,SMK,Menengah,4,97020,8373,estimasi_porsi_nasional,54,126.0,25.78,42.86,8.63
+Maluku dan Papua,Papua,SMP,Dasar,2,113617,4317,estimasi_porsi_nasional,0,126.0,13.29,0.0,3.8
+Maluku dan Papua,Papua,Universitas,Tinggi,6,73032,3936,estimasi_porsi_nasional,69,126.0,12.12,54.76,5.39
+Maluku dan Papua,Papua Barat,<=SD,Dasar,1,96296,2215,estimasi_porsi_nasional,0,109.0,16.1,0.0,2.3
+Maluku dan Papua,Papua Barat,Diploma,Tinggi,5,6259,270,estimasi_porsi_nasional,18,109.0,1.96,16.51,4.31
+Maluku dan Papua,Papua Barat,SMA,Menengah,3,61455,4228,estimasi_porsi_nasional,2,109.0,30.74,1.83,6.88
+Maluku dan Papua,Papua Barat,SMK,Menengah,4,41094,3546,estimasi_porsi_nasional,45,109.0,25.78,41.28,8.63
+Maluku dan Papua,Papua Barat,SMP,Dasar,2,48123,1829,estimasi_porsi_nasional,0,109.0,13.3,0.0,3.8
+Maluku dan Papua,Papua Barat,Universitas,Tinggi,6,30933,1667,estimasi_porsi_nasional,44,109.0,12.12,40.37,5.39
+Maluku dan Papua,Papua Barat Daya,<=SD,Dasar,1,155481,3576,estimasi_porsi_nasional,0,103.0,16.1,0.0,2.3
+Maluku dan Papua,Papua Barat Daya,Diploma,Tinggi,5,10105,436,estimasi_porsi_nasional,20,103.0,1.96,19.42,4.31
+Maluku dan Papua,Papua Barat Daya,SMA,Menengah,3,99226,6827,estimasi_porsi_nasional,3,103.0,30.74,2.91,6.88
+Maluku dan Papua,Papua Barat Daya,SMK,Menengah,4,66350,5726,estimasi_porsi_nasional,24,103.0,25.78,23.3,8.63
+Maluku dan Papua,Papua Barat Daya,SMP,Dasar,2,77700,2953,estimasi_porsi_nasional,0,103.0,13.3,0.0,3.8
+Maluku dan Papua,Papua Barat Daya,Universitas,Tinggi,6,49945,2692,estimasi_porsi_nasional,56,103.0,12.12,54.37,5.39
+Maluku dan Papua,Papua Pegunungan,<=SD,Dasar,1,124173,2856,estimasi_porsi_nasional,0,84.0,16.1,0.0,2.3
+Maluku dan Papua,Papua Pegunungan,Diploma,Tinggi,5,8070,348,estimasi_porsi_nasional,1,84.0,1.96,1.19,4.31
+Maluku dan Papua,Papua Pegunungan,SMA,Menengah,3,79246,5452,estimasi_porsi_nasional,0,84.0,30.74,0.0,6.88
+Maluku dan Papua,Papua Pegunungan,SMK,Menengah,4,52990,4573,estimasi_porsi_nasional,48,84.0,25.78,57.14,8.63
+Maluku dan Papua,Papua Pegunungan,SMP,Dasar,2,62055,2358,estimasi_porsi_nasional,0,84.0,13.29,0.0,3.8
+Maluku dan Papua,Papua Pegunungan,Universitas,Tinggi,6,39888,2150,estimasi_porsi_nasional,35,84.0,12.12,41.67,5.39
+Maluku dan Papua,Papua Selatan,<=SD,Dasar,1,64127,1475,estimasi_porsi_nasional,0,55.0,16.1,0.0,2.3
+Maluku dan Papua,Papua Selatan,Diploma,Tinggi,5,4168,180,estimasi_porsi_nasional,5,55.0,1.96,9.09,4.32
+Maluku dan Papua,Papua Selatan,SMA,Menengah,3,40925,2816,estimasi_porsi_nasional,2,55.0,30.74,3.64,6.88
+Maluku dan Papua,Papua Selatan,SMK,Menengah,4,27366,2362,estimasi_porsi_nasional,19,55.0,25.78,34.55,8.63
+Maluku dan Papua,Papua Selatan,SMP,Dasar,2,32047,1218,estimasi_porsi_nasional,0,55.0,13.3,0.0,3.8
+Maluku dan Papua,Papua Selatan,Universitas,Tinggi,6,20600,1110,estimasi_porsi_nasional,29,55.0,12.12,52.73,5.39
+Maluku dan Papua,Papua Tengah,<=SD,Dasar,1,208071,4786,estimasi_porsi_nasional,0,97.0,16.1,0.0,2.3
+Maluku dan Papua,Papua Tengah,Diploma,Tinggi,5,13523,583,estimasi_porsi_nasional,0,97.0,1.96,0.0,4.31
+Maluku dan Papua,Papua Tengah,SMA,Menengah,3,132788,9136,estimasi_porsi_nasional,1,97.0,30.74,1.03,6.88
+Maluku dan Papua,Papua Tengah,SMK,Menengah,4,88792,7663,estimasi_porsi_nasional,45,97.0,25.78,46.39,8.63
+Maluku dan Papua,Papua Tengah,SMP,Dasar,2,103982,3951,estimasi_porsi_nasional,0,97.0,13.29,0.0,3.8
+Maluku dan Papua,Papua Tengah,Universitas,Tinggi,6,66839,3603,estimasi_porsi_nasional,51,97.0,12.12,52.58,5.39
+Sumatera,Riau,<=SD,Dasar,1,974567,22415,estimasi_porsi_nasional,1,662.0,16.1,0.15,2.3
+Sumatera,Riau,Diploma,Tinggi,5,63340,2730,estimasi_porsi_nasional,8,662.0,1.96,1.21,4.31
+Sumatera,Riau,SMA,Menengah,3,621956,42791,estimasi_porsi_nasional,137,662.0,30.74,20.69,6.88
+Sumatera,Riau,SMK,Menengah,4,415888,35891,estimasi_porsi_nasional,234,662.0,25.78,35.35,8.63
+Sumatera,Riau,SMP,Dasar,2,487033,18507,estimasi_porsi_nasional,118,662.0,13.29,17.82,3.8
+Sumatera,Riau,Universitas,Tinggi,6,313061,16874,estimasi_porsi_nasional,164,662.0,12.12,24.77,5.39
+Sulawesi,Sulawesi Barat,<=SD,Dasar,1,165240,3801,estimasi_porsi_nasional,0,77.0,16.1,0.0,2.3
+Sulawesi,Sulawesi Barat,Diploma,Tinggi,5,10739,463,estimasi_porsi_nasional,0,77.0,1.96,0.0,4.31
+Sulawesi,Sulawesi Barat,SMA,Menengah,3,105454,7255,estimasi_porsi_nasional,4,77.0,30.74,5.19,6.88
+Sulawesi,Sulawesi Barat,SMK,Menengah,4,70515,6085,estimasi_porsi_nasional,28,77.0,25.78,36.36,8.63
+Sulawesi,Sulawesi Barat,SMP,Dasar,2,82577,3138,estimasi_porsi_nasional,0,77.0,13.29,0.0,3.8
+Sulawesi,Sulawesi Barat,Universitas,Tinggi,6,53080,2861,estimasi_porsi_nasional,45,77.0,12.12,58.44,5.39
+Sulawesi,Sulawesi Selatan,<=SD,Dasar,1,1462817,33645,estimasi_porsi_nasional,3,669.0,16.1,0.45,2.3
+Sulawesi,Sulawesi Selatan,Diploma,Tinggi,5,95072,4098,estimasi_porsi_nasional,20,669.0,1.96,2.99,4.31
+Sulawesi,Sulawesi Selatan,SMA,Menengah,3,933551,64228,estimasi_porsi_nasional,104,669.0,30.74,15.55,6.88
+Sulawesi,Sulawesi Selatan,SMK,Menengah,4,624245,53872,estimasi_porsi_nasional,310,669.0,25.78,46.34,8.63
+Sulawesi,Sulawesi Selatan,SMP,Dasar,2,731033,27779,estimasi_porsi_nasional,71,669.0,13.29,10.61,3.8
+Sulawesi,Sulawesi Selatan,Universitas,Tinggi,6,469901,25328,estimasi_porsi_nasional,161,669.0,12.12,24.07,5.39
+Sulawesi,Sulawesi Tengah,<=SD,Dasar,1,347975,8003,estimasi_porsi_nasional,0,185.0,16.1,0.0,2.3
+Sulawesi,Sulawesi Tengah,Diploma,Tinggi,5,22616,975,estimasi_porsi_nasional,5,185.0,1.96,2.7,4.31
+Sulawesi,Sulawesi Tengah,SMA,Menengah,3,222073,15279,estimasi_porsi_nasional,25,185.0,30.74,13.51,6.88
+Sulawesi,Sulawesi Tengah,SMK,Menengah,4,148495,12815,estimasi_porsi_nasional,67,185.0,25.78,36.22,8.63
+Sulawesi,Sulawesi Tengah,SMP,Dasar,2,173898,6608,estimasi_porsi_nasional,0,185.0,13.29,0.0,3.8
+Sulawesi,Sulawesi Tengah,Universitas,Tinggi,6,111780,6025,estimasi_porsi_nasional,88,185.0,12.12,47.57,5.39
+Sulawesi,Sulawesi Tenggara,<=SD,Dasar,1,344187,7916,estimasi_porsi_nasional,0,468.0,16.1,0.0,2.3
+Sulawesi,Sulawesi Tenggara,Diploma,Tinggi,5,22370,964,estimasi_porsi_nasional,2,468.0,1.96,0.43,4.31
+Sulawesi,Sulawesi Tenggara,SMA,Menengah,3,219656,15112,estimasi_porsi_nasional,28,468.0,30.74,5.98,6.88
+Sulawesi,Sulawesi Tenggara,SMK,Menengah,4,146879,12676,estimasi_porsi_nasional,327,468.0,25.78,69.87,8.63
+Sulawesi,Sulawesi Tenggara,SMP,Dasar,2,172005,6536,estimasi_porsi_nasional,10,468.0,13.29,2.14,3.8
+Sulawesi,Sulawesi Tenggara,Universitas,Tinggi,6,110563,5959,estimasi_porsi_nasional,101,468.0,12.12,21.58,5.39
+Sulawesi,Sulawesi Utara,<=SD,Dasar,1,597644,13746,estimasi_porsi_nasional,0,572.0,16.1,0.0,2.3
+Sulawesi,Sulawesi Utara,Diploma,Tinggi,5,38842,1674,estimasi_porsi_nasional,156,572.0,1.96,27.27,4.31
+Sulawesi,Sulawesi Utara,SMA,Menengah,3,381409,26241,estimasi_porsi_nasional,117,572.0,30.74,20.45,6.88
+Sulawesi,Sulawesi Utara,SMK,Menengah,4,255040,22010,estimasi_porsi_nasional,236,572.0,25.78,41.26,8.63
+Sulawesi,Sulawesi Utara,SMP,Dasar,2,298669,11349,estimasi_porsi_nasional,1,572.0,13.29,0.17,3.8
+Sulawesi,Sulawesi Utara,Universitas,Tinggi,6,191982,10348,estimasi_porsi_nasional,62,572.0,12.12,10.84,5.39
+Sumatera,Sumatera Barat,<=SD,Dasar,1,1257582,28924,estimasi_porsi_nasional,0,655.0,16.1,0.0,2.3
+Sumatera,Sumatera Barat,Diploma,Tinggi,5,81734,3523,estimasi_porsi_nasional,37,655.0,1.96,5.65,4.31
+Sumatera,Sumatera Barat,SMA,Menengah,3,802572,55217,estimasi_porsi_nasional,148,655.0,30.74,22.6,6.88
+Sumatera,Sumatera Barat,SMK,Menengah,4,536662,46314,estimasi_porsi_nasional,281,655.0,25.78,42.9,8.63
+Sumatera,Sumatera Barat,SMP,Dasar,2,628468,23882,estimasi_porsi_nasional,27,655.0,13.29,4.12,3.8
+Sumatera,Sumatera Barat,Universitas,Tinggi,6,403974,21774,estimasi_porsi_nasional,162,655.0,12.12,24.73,5.39
+Sumatera,Sumatera Selatan,<=SD,Dasar,1,1206665,27753,estimasi_porsi_nasional,5,575.0,16.1,0.87,2.3
+Sumatera,Sumatera Selatan,Diploma,Tinggi,5,78424,3380,estimasi_porsi_nasional,45,575.0,1.96,7.83,4.31
+Sumatera,Sumatera Selatan,SMA,Menengah,3,770078,52981,estimasi_porsi_nasional,170,575.0,30.74,29.57,6.88
+Sumatera,Sumatera Selatan,SMK,Menengah,4,514934,44439,estimasi_porsi_nasional,137,575.0,25.78,23.83,8.63
+Sumatera,Sumatera Selatan,SMP,Dasar,2,603023,22915,estimasi_porsi_nasional,54,575.0,13.29,9.39,3.8
+Sumatera,Sumatera Selatan,Universitas,Tinggi,6,387618,20893,estimasi_porsi_nasional,164,575.0,12.12,28.52,5.39
+Sumatera,Sumatera Utara,<=SD,Dasar,1,3138123,72177,estimasi_porsi_nasional,0,1429.0,16.1,0.0,2.3
+Sumatera,Sumatera Utara,Diploma,Tinggi,5,203955,8790,estimasi_porsi_nasional,153,1429.0,1.96,10.71,4.31
+Sumatera,Sumatera Utara,SMA,Menengah,3,2002709,137786,estimasi_porsi_nasional,170,1429.0,30.74,11.9,6.88
+Sumatera,Sumatera Utara,SMK,Menengah,4,1339167,115570,estimasi_porsi_nasional,199,1429.0,25.78,13.93,8.63
+Sumatera,Sumatera Utara,SMP,Dasar,2,1568255,59594,estimasi_porsi_nasional,44,1429.0,13.29,3.08,3.8
+Sumatera,Sumatera Utara,Universitas,Tinggi,6,1008061,54334,estimasi_porsi_nasional,863,1429.0,12.12,60.39,5.39

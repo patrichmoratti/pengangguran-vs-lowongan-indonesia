@@ -1,0 +1,8 @@
+# Model, notebook, dan dashboard. Untuk dashboard saja cukup app/requirements.txt
+-r app/requirements.txt
+numpy>=1.26
+scikit-learn>=1.4
+mlxtend>=0.23
+matplotlib>=3.8
+ipykernel>=6.29      # menjalankan notebook di VS Code
+nbformat>=5.9        # notebooks/build_notebook.py

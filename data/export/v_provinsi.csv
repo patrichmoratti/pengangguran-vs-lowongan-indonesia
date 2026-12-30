@@ -1,0 +1,39 @@
+pulau,prov_name,angkatan_kerja,penganggur,tpt,lowongan,lowongan_unik,penganggur_per_lowongan,data_lowongan_cukup
+Sumatera,Aceh,2714518.0,153189.0,5.64,350,96,437.7,False
+Bali dan Nusa Tenggara,Bali,2742720.0,40994.0,1.49,4901,1817,8.4,True
+Jawa,Banten,6168282.0,412356.0,6.69,960,650,429.5,True
+Sumatera,Bengkulu,1154698.0,39364.0,3.41,169,68,232.9,False
+Jawa,DI Yogyakarta,2278814.0,78743.0,3.46,1761,574,44.7,True
+Jawa,DKI Jakarta,5458799.0,330335.0,6.05,2720,1528,121.4,True
+Sulawesi,Gorontalo,655681.0,22418.0,3.42,93,23,241.1,False
+Sumatera,Jambi,1934211.0,82347.0,4.26,250,95,329.4,False
+Jawa,Jawa Barat,26286474.0,1779622.0,6.77,3840,1714,463.4,True
+Jawa,Jawa Tengah,22336198.0,1040401.0,4.66,7943,2624,131.0,True
+Jawa,Jawa Timur,24761734.0,960700.0,3.88,8082,2321,118.9,True
+Kalimantan,Kalimantan Barat,3078685.0,148253.0,4.82,1816,460,81.6,True
+Kalimantan,Kalimantan Selatan,2246548.0,93409.0,4.16,1315,367,71.0,True
+Kalimantan,Kalimantan Tengah,1476295.0,58612.0,3.97,2185,376,26.8,True
+Kalimantan,Kalimantan Timur,2077413.0,107674.0,5.18,858,278,125.5,True
+Kalimantan,Kalimantan Utara,395803.0,15231.0,3.85,107,30,142.3,False
+Sumatera,Kepulauan Bangka Belitung,822311.0,36588.0,4.45,73,26,501.2,False
+Sumatera,Kepulauan Riau,1124534.0,72559.0,6.45,318,162,228.2,True
+Sumatera,Lampung,5066550.0,213173.0,4.21,537,152,397.0,True
+Maluku dan Papua,Maluku,984241.0,61755.0,6.27,159,44,388.4,False
+Maluku dan Papua,Maluku Utara,705578.0,32122.0,4.55,127,45,252.9,False
+Bali dan Nusa Tenggara,Nusa Tenggara Barat,3204661.0,97932.0,3.06,179,79,547.1,False
+Bali dan Nusa Tenggara,Nusa Tenggara Timur,3091518.0,102428.0,3.31,763,167,134.2,True
+Maluku dan Papua,Papua,466491.0,32475.0,6.96,126,27,257.7,False
+Maluku dan Papua,Papua Barat,302078.0,13755.0,4.55,109,27,126.2,False
+Maluku dan Papua,Papua Barat Daya,324071.0,22209.0,6.85,105,24,211.5,False
+Maluku dan Papua,Papua Pegunungan,1057738.0,17737.0,1.68,84,18,211.2,False
+Maluku dan Papua,Papua Selatan,226842.0,9160.0,4.04,55,17,166.5,False
+Maluku dan Papua,Papua Tengah,819960.0,29721.0,3.62,97,17,306.4,False
+Sumatera,Riau,3350137.0,139208.0,4.16,666,198,209.0,True
+Sulawesi,Sulawesi Barat,824036.0,23603.0,2.86,77,22,306.5,False
+Sulawesi,Sulawesi Selatan,4968027.0,208950.0,4.21,684,271,305.5,True
+Sulawesi,Sulawesi Tengah,1702551.0,49705.0,2.92,185,66,268.7,False
+Sulawesi,Sulawesi Tenggara,1483197.0,49164.0,3.31,478,128,102.9,True
+Sulawesi,Sulawesi Utara,1424701.0,85368.0,5.99,572,218,149.2,True
+Sumatera,Sumatera Barat,3198216.0,179634.0,5.62,678,238,264.9,True
+Sumatera,Sumatera Selatan,4664935.0,172361.0,3.69,628,179,274.5,True
+Sumatera,Sumatera Utara,8424525.0,448252.0,5.32,1437,385,311.9,True
