@@ -56,16 +56,6 @@ streamlit run app/streamlit_app.py
 
 Untuk Streamlit Community Cloud, pilih `app/streamlit_app.py` sebagai main file. Secrets tidak diperlukan.
 
-## Yang tidak disertakan
-
-Pengumpulan data (crawler dan unduhan BPS), data warehouse PostgreSQL, dan dashboard Tableau adalah bagian dari
-proyek yang sama, tetapi tidak ada di repo ini. Data mentah tingkat lowongan juga tidak disertakan. Akibatnya:
-
-* Notebook dapat dibaca lengkap dengan grafik dan hasilnya, tetapi tidak dapat dijalankan ulang hanya dari repo ini.
-  Tabel yang menampilkan baris lowongan satu per satu sudah dikosongkan.
-* `models/train.py` membutuhkan data warehouse tersebut (koneksi lewat variabel lingkungan `PG_DSN`).
-* `analysis/assess_clean.py` membutuhkan data mentah dan tabel referensi wilayah.
-
 ## Sumber data dan batasan
 
 * **Karirhub Kemnaker** (<https://karirhub.kemnaker.go.id>), diambil 29 Desember 2026. Lowongan yang berasal dari
